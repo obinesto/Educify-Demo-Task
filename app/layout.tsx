@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     "A demo page built off Educify's recommendation figma template page, with server integration included",
   authors: [
     {
-      url: "https://cyprianobi.vercel.app/",
+      url: "https://obinestotech.com",
       name: "Cyprian Obi",
     },
   ],
